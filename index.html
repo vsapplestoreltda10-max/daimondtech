@@ -1,194 +1,107 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Versus Tech Gamer | Oficial</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root { --primary: #007bff; --dark: #050505; --card: #111; --green: #25D366; --glass: rgba(174, 82, 255, 0.2); }
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
-        body { background: var(--dark); color: white; overflow-x: hidden; scroll-behavior: smooth; }
-        
-        header { padding: 25px; display: flex; justify-content: center; background: rgba(0,0,0,0.98); border-bottom: 2px solid var(--primary); position: sticky; top: 0; z-index: 100; }
-        .logo-img { height: 80px; }
-
-        /* BANNER ROTATIVO CORRIGIDO - 4 SEGUNDOS POR MSG */
-        .slider-container { 
-            width: 100%; 
-            background: #1a052e; 
-            overflow: hidden; /* Isso esconde as outras mensagens */
-            height: 60px; 
-            display: flex; 
-            align-items: center; 
-            border-bottom: 1px solid var(--primary); 
-        }
-        .slider { 
-            display: flex; 
-            width: 500%; /* 5 slides = 500% */
-            animation: slideText 20s infinite ease-in-out; /* 20s / 5 slides = 4s por slide */
-        }
-        .slide { 
-            width: 20%; /* Cada slide ocupa exatamente o espaço visível */
-            text-align: center; 
-            font-size: 16px; 
-            font-weight: 800; 
-            text-transform: uppercase; 
-            color: #fff; 
-            flex-shrink: 0; 
-            padding: 0 10px;
-        }
-        
-        @keyframes slideText { 
-            0%, 18% { transform: translateX(0); }
-            20%, 38% { transform: translateX(-20%); }
-            40%, 58% { transform: translateX(-40%); }
-            60%, 78% { transform: translateX(-60%); }
-            80%, 98% { transform: translateX(-80%); }
-            100% { transform: translateX(0); }
-        }
-
-        .section-title { text-align: center; padding: 50px 20px 20px; color: var(--primary); font-size: 28px; font-weight: 800; text-transform: uppercase; }
-        .price-table-section { padding: 20px; max-width: 1100px; margin: auto; }
-        .price-table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 20px; overflow: hidden; border: 1px solid var(--glass); }
-        .price-table th { background: var(--primary); padding: 20px; text-align: left; font-size: 14px; text-transform: uppercase; color: white; }
-        .price-table td { padding: 15px 20px; border-bottom: 1px solid var(--glass); font-size: 15px; }
-
-        .shipping-info { padding: 40px 20px; max-width: 1200px; margin: auto; }
-        .shipping-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
-        .ship-card { background: linear-gradient(145deg, #150226, #000); border: 2px solid var(--primary); padding: 40px; border-radius: 25px; text-align: center; }
-        .ship-card img { height: 50px; margin-bottom: 20px; }
-        .ship-card h3 { color: var(--primary); margin-bottom: 15px; font-size: 22px; font-weight: 800; }
-        .ship-card p { font-size: 15px; line-height: 1.6; opacity: 0.9; }
-
-        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 40px 20px; max-width: 1400px; margin: auto; }
-        .card { background: var(--card); border: 1px solid var(--glass); border-radius: 20px; padding: 30px; text-align: center; display: flex; flex-direction: column; transition: 0.3s; }
-        .card h3 { font-size: 18px; margin-bottom: 10px; font-weight: 700; color: #fff; }
-        .entrada { color: var(--primary); font-weight: 700; font-size: 14px; text-transform: uppercase; }
-        .parcela { font-size: 28px; font-weight: 800; color: #fff; margin: 10px 0; }
-        .btn-link { background: var(--green); color: white; text-decoration: none; padding: 15px; border-radius: 12px; font-weight: 800; margin-top: auto; display: block; }
-
-        .deposits { background: #080808; padding: 80px 20px; border-top: 1px solid var(--glass); }
-        .deposits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; max-width: 1300px; margin: auto; }
-        .dep-card { background: #121212; padding: 25px; border-radius: 15px; border-left: 6px solid var(--primary); }
-        .stars { color: #007bff; margin-bottom: 10px; font-size: 18px; }
-        .dep-name { display: block; font-weight: 800; color: var(--primary); font-size: 15px; margin-top: 10px;}
-
-        .wa-float { position: fixed; bottom: 35px; right: 35px; background: var(--green); width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 1000; box-shadow: 0 10px 25px rgba(0,0,0,0.4); }
-        footer { text-align: center; padding: 40px; opacity: 0.5; font-size: 12px; border-top: 1px solid var(--glass); }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090912">
+<title>Diamond Connect | Tecnologia e Smartphones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090912;--panel:#11111e;--panel2:#171729;--blue:#3b82f6;--blue2:#1d4ed8;--text:#f7f5fc;--muted:#aaa6ba;--line:rgba(255,255,255,.09);--green:#25d366}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 50% -15%,rgba(37,99,235,.22),transparent 38%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{height:76px;position:sticky;top:0;z-index:20;background:rgba(9,9,18,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font:800 21px Outfit,sans-serif;letter-spacing:-.7px;display:flex;align-items:center;gap:10px}.gem{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#93c5fd,#1d4ed8);display:grid;place-items:center;color:#06152e;font-size:19px;box-shadow:0 0 25px #2563eb55}.navlinks{display:flex;gap:25px;color:#d0cbdc;font-size:13px;font-weight:600}.navlinks a:hover{color:#60a5fa}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,#3b82f6,#1d4ed8);font-weight:700;font-size:14px;box-shadow:0 8px 28px #1d4ed835;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.secondary{background:#ffffff0c;border:1px solid var(--line);box-shadow:none}.hero{padding:86px 0 76px;text-align:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #3b82f655;background:#3b82f614;color:#93c5fd;padding:7px 13px;border-radius:30px;font-size:11px;font-weight:800;letter-spacing:1.2px}.hero h1{font:800 clamp(39px,7vw,68px)/1.08 Outfit,sans-serif;letter-spacing:-2.6px;max-width:850px;margin:22px auto 18px}.hero h1 span{background:linear-gradient(90deg,#fff,#60a5fa 65%,#93c5fd);background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:17px;max-width:690px;margin:0 auto 27px}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.trust{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;color:#d2cedc;font-size:13px;margin-top:30px}.trust span{display:flex;align-items:center;gap:7px}.trust b{color:#60a5fa}
+section{padding:66px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 34px}.kicker{font-size:11px;letter-spacing:1.7px;text-transform:uppercase;color:#60a5fa;font-weight:800}.section-head h2{font:700 clamp(28px,4vw,40px)/1.15 Outfit,sans-serif;letter-spacing:-1px;margin:9px 0 10px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.info-card,.product,.review,.security-card{background:linear-gradient(145deg,#171729,#10101b);border:1px solid var(--line);border-radius:18px;padding:23px}.feature .ico,.info-card .ico{font-size:25px}.feature h3,.info-card h3{font:700 18px Outfit;margin:10px 0 6px}.feature p,.info-card p{color:var(--muted);font-size:14px;margin:0}.price-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#11111e}.price-table{width:100%;border-collapse:collapse;min-width:540px}.price-table th,.price-table td{text-align:left;padding:13px 18px;border-bottom:1px solid var(--line);font-size:14px}.price-table th{color:#93c5fd;background:#ffffff08;font-size:12px;text-transform:uppercase;letter-spacing:.8px}.price-table tr:last-child td{border:0}.price-table td:not(:first-child){font-weight:700;font-variant-numeric:tabular-nums}.price-note{text-align:center;color:var(--muted);font-size:12px;margin-top:13px}
+.catalog{grid-template-columns:repeat(4,1fr)}.product{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:.22s}.product:hover{transform:translateY(-4px);border-color:#3b82f666}.product-top{height:128px;background:radial-gradient(circle at 50% 80%,#1d4ed844,transparent 65%),linear-gradient(135deg,#10264a,#11111e);display:grid;place-items:center;font-size:48px}.product-body{padding:17px;display:flex;flex-direction:column;flex:1}.tag{font-size:10px;color:#bfdbfe;text-transform:uppercase;font-weight:800;letter-spacing:1px}.product h3{font:700 16px Outfit;margin:5px 0 10px}.product .values{color:var(--muted);font-size:13px;margin-bottom:14px}.product .values strong{color:#fff}.product .btn{width:100%;margin-top:auto;padding:10px;font-size:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about-art{min-height:300px;border-radius:24px;border:1px solid #3b82f644;background:radial-gradient(circle at 50% 40%,#2563eb55,transparent 55%),linear-gradient(145deg,#10264a,#10101a);display:grid;place-items:center;font-size:90px}.about h2{font:700 36px/1.1 Outfit;margin:10px 0}.about p{color:var(--muted)}.stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px}.stat{background:#ffffff08;border:1px solid var(--line);padding:12px 15px;border-radius:12px}.stat strong{display:block;font:700 21px Outfit;color:#93c5fd}.stat small{color:var(--muted);font-size:11px}
+.reviews{grid-template-columns:repeat(3,1fr)}.review{padding:20px}.stars{color:#fbbf24;letter-spacing:2px}.review p{font-size:14px;color:#e1ddea;min-height:48px}.review strong{font-size:13px}.security{grid-template-columns:repeat(3,1fr)}.security-card{display:flex;gap:13px;align-items:flex-start}.security-card .ico{font-size:24px}.security-card strong{font:700 16px Outfit}.security-card p{font-size:13px;color:var(--muted);margin:4px 0 0}
+.final-cta{padding:55px 25px;border:1px solid #3b82f655;border-radius:24px;text-align:center;background:radial-gradient(ellipse at 50% 120%,#1d4ed844,transparent 65%),#141222}.final-cta h2{font:700 34px Outfit;margin:0 0 9px}.final-cta p{color:var(--muted);margin:0 0 22px}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:#eee}
+.float{position:fixed;right:20px;bottom:20px;z-index:30;width:56px;height:56px;border-radius:50%;background:var(--green);display:grid;place-items:center;font-size:27px;box-shadow:0 8px 25px #0008}
+@media(max-width:900px){.catalog{grid-template-columns:repeat(3,1fr)}.navlinks{gap:13px}.grid.reviews{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.wrap{width:min(100% - 28px,1160px)}header{height:66px}.brand{font-size:18px}.navlinks{display:none}.nav-cta{padding:10px 12px;font-size:12px}.hero{padding:65px 0 55px}.hero h1{letter-spacing:-1.5px}.hero p{font-size:15px}.trust{gap:12px;font-size:11px}section{padding:52px 0}.grid,.catalog,.reviews,.security{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr;gap:22px}.about-art{min-height:210px}.about h2{font-size:30px}.feature,.info-card{padding:17px}.product-top{height:105px}.product-body{padding:13px}.product h3{font-size:14px}.product .values{font-size:12px}.final-cta h2{font-size:28px}}
+@media(max-width:390px){.catalog,.grid,.reviews,.security{grid-template-columns:1fr}.product-top{height:120px}}
+</style>
 </head>
 <body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="gem">◆</span> DIAMOND CONNECT</a>
+<nav class="navlinks"><a href="#diferenciais">Diferenciais</a><a href="#tabela">Tabela</a><a href="#catalogo">Catálogo</a><a href="#sobre">Sobre</a></nav>
+<a class="nav-cta wa-link" href="#" target="_blank" rel="noopener">WhatsApp ↗</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="eyebrow">💎 DIAMOND CONNECT • OFICIAL</div>
+<h1>Seu próximo dispositivo <span>está aqui.</span></h1>
+<p>Smartphones, consoles e tecnologia com condições facilitadas, atendimento especializado e envio seguro para todo o Brasil.</p>
+<div class="actions"><a class="btn" href="#catalogo">Ver catálogo ↓</a><a class="btn secondary wa-link" href="#" target="_blank" rel="noopener">Falar no WhatsApp ↗</a></div>
+<div class="trust"><span><b>✓</b> Produtos originais</span><span><b>✓</b> Garantia</span><span><b>✓</b> Envio seguro</span><span>💳 Parcelamento facilitado</span></div>
+</div></div>
 
-    <header>
-        
-    </header>
+<section id="diferenciais"><div class="wrap"><div class="section-head"><div class="kicker">Por que escolher a gente</div><h2>Diferenciais da nossa loja</h2><p>Tudo pensado para tornar sua experiência simples, segura e transparente.</p></div>
+<div class="grid">
+<article class="feature"><div class="ico">💳</div><h3>Parcelamento facilitado</h3><p>Consulte nossas condições de entrada e parcelamento diretamente com nossa equipe.</p></article>
+<article class="feature"><div class="ico">🛡️</div><h3>Garantia Real</h3><p>Mais tranquilidade para você adquirir seu dispositivo com segurança.</p></article>
+<article class="feature"><div class="ico">📦</div><h3>Envio Seguro</h3><p>Seus pedidos são enviados com rastreamento para acompanhamento da entrega.</p></article>
+</div></div></section>
 
-    <div class="slider-container">
-        <div class="slider">
-            <div class="slide">🚀 ENVIAMOS PARA TODO O BRASIL VIA SEDEX</div>
-            <div class="slide">💎 IPHONES LACRADOS COM 1 ANO DE GARANTIA</div>
-            <div class="slide">💳 PARCELAMENTO NO BOLETO SEM BUROCRACIA</div>
-            <div class="slide">🛡️ PRODUTOS 100% ORIGINAIS E SEGURADOS</div>
-            <div class="slide">📱 SUPORTE ESPECIALIZADO VIA WHATSAPP</div>
-        </div>
-    </div>
+<section id="tabela"><div class="wrap"><div class="section-head"><div class="kicker">Preços</div><h2>Tabela de Preços Oficial</h2><p>Confira nossas condições de pagamento.</p></div>
+<div class="price-wrap"><table class="price-table"><thead><tr><th>Dispositivo</th><th>Entrada</th><th>Parcelas (16x)</th></tr></thead><tbody>
+<tr><td>iPhone 14 256GB</td><td>R$ 250</td><td>R$ 210</td></tr><tr><td>iPhone 14 Pro 256GB</td><td>R$ 375</td><td>R$ 250</td></tr><tr><td>iPhone 14 Pro Max 256GB</td><td>R$ 400</td><td>R$ 280</td></tr><tr><td>iPhone 15 256GB</td><td>R$ 250</td><td>R$ 260</td></tr><tr><td>iPhone 15 Plus 256GB</td><td>R$ 300</td><td>R$ 290</td></tr><tr><td>iPhone 15 Pro 256GB</td><td>R$ 400</td><td>R$ 380</td></tr><tr><td>iPhone 15 Pro Max 256GB</td><td>R$ 500</td><td>R$ 420</td></tr><tr><td>iPhone 16 256GB</td><td>R$ 500</td><td>R$ 320</td></tr><tr><td>iPhone 16 Pro 256GB</td><td>R$ 800</td><td>R$ 470</td></tr><tr><td>iPhone 16 Pro Max 256GB</td><td>R$ 1.000</td><td>R$ 550</td></tr><tr><td>iPhone 17 Normal 256GB</td><td>R$ 500</td><td>R$ 465</td></tr><tr><td>iPhone 17 Air 256GB</td><td>R$ 700</td><td>R$ 610</td></tr><tr><td>iPhone 17 Pro 256GB</td><td>R$ 1.000</td><td>R$ 665</td></tr><tr><td>iPhone 17 Pro Max 256GB</td><td>R$ 1.350</td><td>R$ 715</td></tr><tr><td>Xbox Series X 1TB</td><td>R$ 300</td><td>R$ 265</td></tr><tr><td>PS5 Slim 1TB</td><td>R$ 300</td><td>R$ 265</td></tr>
+</tbody></table></div><p class="price-note">* Consulte disponibilidade, cores e condições atualizadas diretamente com nossa equipe.</p>
+<div class="grid" style="margin-top:20px"><article class="info-card"><div class="ico">🚚</div><h3>Prazo de entrega</h3><p>Receba seu dispositivo em sua residência entre 3 a 4 dias úteis após a postagem.</p></article><article class="info-card"><div class="ico">📍</div><h3>Rastreio seguro</h3><p>O código de rastreamento é enviado para seu WhatsApp assim que o pedido for postado.</p></article><article class="info-card"><div class="ico">🛡️</div><h3>Envio com seguro</h3><p>Todas as encomendas via SEDEX possuem seguro contra extravios.</p></article></div>
+</div></section>
 
-    <h2 class="section-title">Tabela de Preços Oficial</h2>
-    <section class="price-table-section">
-        <table class="price-table">
-            <thead><tr><th>Dispositivo</th><th>Entrada</th><th>Parcelas (16x)</th></tr></thead>
-            <tbody>
-                <tr><td>iPhone 14 256GB</td><td>R$ 250</td><td>R$ 210</td></tr>
-                <tr><td>iPhone 14 Pro 256GB</td><td>R$ 375</td><td>R$ 250</td></tr>
-                <tr><td>iPhone 14 Pro Max 256GB</td><td>R$ 400</td><td>R$ 280</td></tr>
-                <tr><td>iPhone 15 256GB</td><td>R$ 250</td><td>R$ 260</td></tr>
-                <tr><td>iPhone 15 Plus 256GB</td><td>R$ 300</td><td>R$ 290</td></tr>
-                <tr><td>iPhone 15 Pro 256GB</td><td>R$ 400</td><td>R$ 380</td></tr>
-                <tr><td>iPhone 15 Pro Max 256GB</td><td>R$ 500</td><td>R$ 420</td></tr>
-                <tr><td>iPhone 16 256GB</td><td>R$ 500</td><td>R$ 320</td></tr>
-                <tr><td>iPhone 16 Pro 256GB</td><td>R$ 800</td><td>R$ 470</td></tr>
-                <tr><td>iPhone 16 Pro Max 256GB</td><td>R$ 1000</td><td>R$ 550</td></tr>
-                <tr><td>iPhone 17 Normal 256GB</td><td>R$ 500</td><td>R$ 465</td></tr>
-                <tr><td>iPhone 17 Air 256GB</td><td>R$ 700</td><td>R$ 610</td></tr>
-                <tr><td>iPhone 17 Pro 256GB</td><td>R$ 1000</td><td>R$ 665</td></tr>
-                <tr><td>iPhone 17 Pro Max 256GB</td><td>R$ 1350</td><td>R$ 715</td></tr>
-                <tr><td>Xbox Series X 1TB</td><td>R$ 300</td><td>R$ 265</td></tr>
-                <tr><td>PS5 Slim 1TB</td><td>R$ 300</td><td>R$ 265</td></tr>
-            </tbody>
-        </table>
-    </section>
+<section id="catalogo"><div class="wrap"><div class="section-head"><div class="kicker">Produtos</div><h2>Catálogo de Dispositivos</h2><p>Escolha seu dispositivo e fale diretamente com nosso atendimento.</p></div>
+<div class="grid catalog" id="products"></div></div></section>
 
-    <section class="shipping-info">
-        <div class="shipping-grid">
-            <div class="ship-card">
-                
-                <h3>PRAZO DE ENTREGA</h3>
-                <p>Receba seu dispositivo em sua residência entre <b>3 a 4 dias úteis</b> após a postagem.</p>
-            </div>
-            <div class="ship-card">
-                
-                <h3>RASTREIO SEGURO</h3>
-                <p>O código é enviado para seu WhatsApp assim que o pedido for postado.</p>
-            </div>
-            <div class="ship-card">
-                
-                <h3>ENVIO COM SEGURO</h3>
-                <p>Todas as encomendas via SEDEX possuem seguro total contra extravios.</p>
-            </div>
-        </div>
-    </section>
+<section id="sobre"><div class="wrap about"><div class="about-art">💎</div><div><div class="kicker">Quem somos</div><h2>Sobre a Diamond Connect</h2><h3 style="font:600 18px Outfit">Tecnologia que combina confiança e praticidade.</h3><p>A Diamond Connect trabalha com smartphones, consoles e produtos de tecnologia, oferecendo condições facilitadas e atendimento direto pelo WhatsApp.</p><p>Nosso objetivo é tornar sua compra mais simples, transparente e segura.</p><div class="stats"><div class="stat"><strong>100%</strong><small>Atendimento online</small></div><div class="stat"><strong>16x</strong><small>Parcelamento</small></div><div class="stat"><strong>3–4</strong><small>Dias úteis após postagem</small></div><div class="stat"><strong>Brasil</strong><small>Envios nacionais</small></div></div></div></div></section>
 
-    <h2 class="section-title">Catálogo de Dispositivos</h2>
-    <div class="products">
-        <div class="card"><h3>iPhone 14 256GB</h3><p class="entrada">Entrada R$ 250</p><span class="parcela">16x R$ 210</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2014%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$250%20-%20Parcela:%2016x%20de%20R$210.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 14 Pro 256GB</h3><p class="entrada">Entrada R$ 375</p><span class="parcela">16x R$ 250</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2014%20Pro%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$375%20-%20Parcela:%2016x%20de%20R$250.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 14 Pro Max 256GB</h3><p class="entrada">Entrada R$ 400</p><span class="parcela">16x R$ 280</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2014%20Pro%20Max%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$400%20-%20Parcela:%2016x%20de%20R$280.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        
-        <div class="card"><h3>iPhone 15 256GB</h3><p class="entrada">Entrada R$ 250</p><span class="parcela">16x R$ 260</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2015%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$250%20-%20Parcela:%2016x%20de%20R$260.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 15 Plus 256GB</h3><p class="entrada">Entrada R$ 300</p><span class="parcela">16x R$ 290</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2015%20Plus%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$300%20-%20Parcela:%2016x%20de%20R$290.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 15 Pro 256GB</h3><p class="entrada">Entrada R$ 400</p><span class="parcela">16x R$ 380</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2015%20Pro%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$400%20-%20Parcela:%2016x%20de%20R$380.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 15 Pro Max 256GB</h3><p class="entrada">Entrada R$ 500</p><span class="parcela">16x R$ 420</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2015%20Pro%20Max%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$500%20-%20Parcela:%2016x%20de%20R$420.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
+<section><div class="wrap"><div class="section-head"><div class="kicker">Experiências</div><h2>Feedback dos nossos clientes</h2></div><div class="grid reviews">
+<article class="review"><div class="stars">★★★★★</div><p>"Meu iPhone chegou em 3 dias certinho em casa. Top demais!"</p><strong>Felipe Albuquerque</strong></article>
+<article class="review"><div class="stars">★★★★★</div><p>"A Diamond Connect é muito confiável, o suporte é excelente."</p><strong>Juliana Costa</strong></article>
+<article class="review"><div class="stars">★★★★★</div><p>"Chegou lacrado e com garantia. Recomendo a todos."</p><strong>Bruno Mendes</strong></article>
+<article class="review"><div class="stars">★★★★★</div><p>"Melhor preço do mercado gamer."</p><strong>Ricardo G.</strong></article>
+<article class="review"><div class="stars">★★★★★</div><p>"Tirei todas as dúvidas no WhatsApp."</p><strong>Mariana S.</strong></article>
+<article class="review"><div class="stars">★★★★★</div><p>"Aparelho lacrado e original."</p><strong>Leonardo F.</strong></article>
+<article class="review"><div class="stars">★★★★★</div><p>"Comprei o PS5 e chegou perfeito."</p><strong>Beatriz L.</strong></article>
+<article class="review"><div class="stars">★★★★★</div><p>"Loja de confiança mesmo."</p><strong>Tiago M.</strong></article>
+<article class="review"><div class="stars">★★★★★</div><p>"Envio segurado me deu tranquilidade."</p><strong>Fernanda O.</strong></article>
+</div></div></section>
 
-        <div class="card"><h3>iPhone 16 256GB</h3><p class="entrada">Entrada R$ 500</p><span class="parcela">16x R$ 320</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2016%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$500%20-%20Parcela:%2016x%20de%20R$320.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 16 Pro 256GB</h3><p class="entrada">Entrada R$ 800</p><span class="parcela">16x R$ 470</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2016%20Pro%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$800%20-%20Parcela:%2016x%20de%20R$470.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 16 Pro Max 256GB</h3><p class="entrada">Entrada R$ 1000</p><span class="parcela">16x R$ 550</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2016%20Pro%20Max%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$1000%20-%20Parcela:%2016x%20de%20R$550.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
+<section><div class="wrap"><div class="section-head"><div class="kicker">Segurança</div><h2>Compre com tranquilidade</h2></div><div class="grid security">
+<article class="security-card"><div class="ico">🔒</div><div><strong>Compra segura</strong><p>Atendimento direto e transparente.</p></div></article>
+<article class="security-card"><div class="ico">📦</div><div><strong>Envio rastreado</strong><p>Acompanhe seu pedido durante a entrega.</p></div></article>
+<article class="security-card"><div class="ico">💬</div><div><strong>Suporte WhatsApp</strong><p>Fale com nossa equipe durante sua compra.</p></div></article>
+</div></div></section>
 
-        <div class="card"><h3>iPhone 17 Normal 256GB</h3><p class="entrada">Entrada R$ 500</p><span class="parcela">16x R$ 465</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2017%20Normal%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$500%20-%20Parcela:%2016x%20de%20R$465.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 17 Air 256GB</h3><p class="entrada">Entrada R$ 700</p><span class="parcela">16x R$ 610</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2017%20Air%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$700%20-%20Parcela:%2016x%20de%20R$610.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 17 Pro 256GB</h3><p class="entrada">Entrada R$ 1000</p><span class="parcela">16x R$ 665</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2017%20Pro%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$1000%20-%20Parcela:%2016x%20de%20R$665.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-        <div class="card"><h3>iPhone 17 Pro Max 256GB</h3><p class="entrada">Entrada R$ 1350</p><span class="parcela">16x R$ 715</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20iPhone%2017%20Pro%20Max%20-%20Capacidade:%20256GB%20-%20Entrada:%20R$1350%20-%20Parcela:%2016x%20de%20R$715.%20Cor%20a%20consultar%20com%20o%20atendente." class="btn-link">RESERVAR</a></div>
-
-        <div class="card"><h3>Xbox Series X 1TB</h3><p class="entrada">Entrada R$ 300</p><span class="parcela">16x R$ 265</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20Xbox%20Series%20X%20-%20Capacidade:%201TB%20-%20Entrada:%20R$300%20-%20Parcela:%2016x%20de%20R$265." class="btn-link">COMPRAR</a></div>
-        <div class="card"><h3>PS5 Slim 1TB</h3><p class="entrada">Entrada R$ 300</p><span class="parcela">16x R$ 265</span><a href="https://wa.me/5511944967694?text=Dispositivo%20selecionado:%20PS5%20Slim%20-%20Capacidade:%201TB%20-%20Entrada:%20R$300%20-%20Parcela:%2016x%20de%20R$265." class="btn-link">COMPRAR</a></div>
-    </div>
-
-    <section class="deposits">
-        <h2 class="section-title">Feedback dos Nossos Clientes</h2>
-        <div class="deposits-grid">
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Meu iPhone chegou em 3 dias certinho em casa. Top demais!"</p><span class="dep-name">Felipe Albuquerque</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"A Versus Tech é muito confiável, o suporte é excelente."</p><span class="dep-name">Juliana Costa</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Chegou lacrado e com garantia. Recomendo a todos."</p><span class="dep-name">Bruno Mendes</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Melhor preço do mercado gamer."</p><span class="dep-name">Ricardo G.</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Tirei todas as dúvidas no WhatsApp."</p><span class="dep-name">Mariana S.</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Aparelho lacrado e original."</p><span class="dep-name">Leonardo F.</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Comprei o PS5 e chegou perfeito."</p><span class="dep-name">Beatriz L.</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Loja de confiança mesmo."</p><span class="dep-name">Tiago M.</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Envio segurado me deu tranquilidade."</p><span class="dep-name">Fernanda O.</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"iPhone 16 Pro Max é sensacional."</p><span class="dep-name">Gustavo P.</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Transparência total em tudo."</p><span class="dep-name">Aline R.</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"O rastreio é atualizado rápido."</p><span class="dep-name">Rodrigo V.</span></div>
-            <div class="dep-card"><div class="stars">★★★★★</div><p>"Melhor experiência de compra."</p><span class="dep-name">Camila X.</span></div>
-        </div>
-    </section>
-
-    <a href="https://wa.me/5511944967694" class="wa-float" target="_blank">
-        
-    </a>
-
-    <footer>
-        Versus Tech Gamer © 2026 | CNPJ: 45.234.890/0001-12 | São Paulo - BR
-    </footer>
-
+<section><div class="wrap"><div class="final-cta"><h2>Encontrou seu dispositivo?</h2><p>Fale agora com a Diamond Connect e consulte disponibilidade e condições.</p><a class="btn wa-link" href="#" target="_blank" rel="noopener">Falar com a Diamond Connect ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>💎 Diamond Connect</strong><br>Tecnologia e smartphones • São Paulo - BR</div><div>CNPJ: 45.145.228/0001-08<br>© 2026 Diamond Connect. Todos os direitos reservados.</div></div></footer>
+<a class="float wa-link" href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">◉</a>
+<script>
+const WHATSAPP = "5511967430104";
+const PHONE_DISPLAY = "+55 11 96743-0104";
+const products = [
+["iPhone 14 256GB","250","210","📱"],["iPhone 14 Pro 256GB","375","250","📱"],["iPhone 14 Pro Max 256GB","400","280","📱"],
+["iPhone 15 256GB","250","260","📱"],["iPhone 15 Plus 256GB","300","290","📱"],["iPhone 15 Pro 256GB","400","380","📱"],
+["iPhone 15 Pro Max 256GB","500","420","📱"],["iPhone 16 256GB","500","320","📱"],["iPhone 16 Pro 256GB","800","470","📱"],
+["iPhone 16 Pro Max 256GB","1000","550","📱"],["iPhone 17 Normal 256GB","500","465","📱"],["iPhone 17 Air 256GB","700","610","📱"],
+["iPhone 17 Pro 256GB","1000","665","📱"],["iPhone 17 Pro Max 256GB","1350","715","📱"],["Xbox Series X 1TB","300","265","🎮"],["PS5 Slim 1TB","300","265","🎮"]
+];
+const money = n => Number(n).toLocaleString("pt-BR");
+const container = document.getElementById("products");
+products.forEach(([name,entry,installment,emoji])=>{
+ const kind=name.startsWith("Xbox")?"Xbox":name.startsWith("PS5")?"PlayStation":"iPhone";
+ const verb=kind==="iPhone"?"RESERVAR":"COMPRAR";
+ const message=encodeURIComponent(`Olá! Tenho interesse no ${name}. Gostaria de consultar disponibilidade e condições.`);
+ const card=document.createElement("article");
+ card.className="product";
+ card.innerHTML=`<div class="product-top" aria-hidden="true">${emoji}</div><div class="product-body"><span class="tag">${kind}</span><h3>${name}</h3><div class="values">Entrada <strong>R$ ${money(entry)}</strong><br>16x <strong>R$ ${money(installment)}</strong></div><a class="btn" href="https://wa.me/${WHATSAPP}?text=${message}" target="_blank" rel="noopener">${verb} ↗</a></div>`;
+ container.appendChild(card);
+});
+const generalMessage=encodeURIComponent("Olá! Vim pelo site da Diamond Connect e gostaria de atendimento.");
+document.querySelectorAll(".wa-link").forEach(a=>a.href=`https://wa.me/${WHATSAPP}?text=${generalMessage}`);
+</script>
 </body>
 </html>
